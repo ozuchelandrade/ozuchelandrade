@@ -6,7 +6,7 @@ Desarrollador **Full Stack** con más de 8 años de experiencia en **.NET, C# y 
 - 🤖 Uso avanzado de **Claude Code** para desarrollo asistido por IA
 - 🌱 Aprendiendo: arquitecturas modernas, microservicios y DDD
 - 💼 Disponible para nuevas oportunidades como Desarrollador Full Stack / .NET
-- 📫 Contacto: [LinkedIn](https://www.linkedin.com/in/oscar-zuchel-94624231a/)
+- 📫 Contacto: [LinkedIn](https://www.linkedin.com/in/oscar-zuchel-andrade-94624231a/)
 
 ## 🛠️ Tecnologías
 
